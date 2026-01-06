@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- ========================== Meta e Información Básica ========================== -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tiziano Alexis Rivero - Portfolio</title>
+    <!-- Favicon para mostrar icono en la pestaña del navegador -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <!-- ========================== Librerías externas ========================== -->
+    <!-- Font Awesome: Iconos vectoriales para botones y UI -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<script src="codigo.js" defer></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<body>
+
+    <!-- ========================== Header ========================== -->
+    <header>
+        <img src="img/FotoProfesional.png">
+        <h1>Tiziano Rivero</h1>
+        <p>Desarrollador .NET · Backend & Frontend · C#</p>
+        <div class="header-actions">
+            <a class="header-btn" href="https://www.linkedin.com/in/tiziano-rivero-56722b222/" target="_blank"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
+            <a class="header-btn" href="https://github.com/TizianoRivero" target="_blank"><i class="fab fa-github"></i><span>GitHub</span></a>
+        </div>
+    </header>
+
+    <!-- ========================== Contenido Principal ========================== -->
+    <main>
+        <!-- Sobre mí -->
+        <section id="sobre-mi" data-aos="fade-up">
+            <h2>Sobre mí</h2>
+            <p>
+                Desarrollador .NET orientado a backend, con experiencia en C#, ASP.NET Core y SQL Server. Trabajo en el desarrollo de APIs REST, lógica de negocio, modelado de datos y arquitecturas en capas, aplicando principios SOLID y OOP.
+            </p>    
+            </p>
+                Participé en proyectos end-to-end: análisis de requerimientos, diseño de bases de datos, implementación de APIs, pruebas automatizadas y despliegue. Experiencia con Entity Framework Core, LINQ, inyección de dependencias y validación de APIs con Postman.
+            </p>
+            </p>
+                Colaboré en la migración de aplicaciones monolíticas a microservicios y en decisiones de diseño backend. Uso de Azure, Docker y CI/CD con Azure DevOps y GitHub en entornos ágiles (Scrum y Kanban).
+            </p>
+        </section>
+
+        <!-- Experiencia -->
+        <section data-aos="fade-up" data-aos-delay="80">
+            <h2>Experiencia</h2>
+            <ul>
+                <li>
+                    <strong>Desarrollador .NET | [2023 - Actualidad]</strong>
+                    <p class="exp-detail">• Trabajo en el desarrollo de extremo a extremo, incluido el análisis de requisitos, el modelado de datos, la implementación de la lógica de backend y la integración con aplicaciones frontend.</p>
+                    <p class="exp-detail">• Diseñé, desarrollé y mantuve sistemas backend y API RESTful utilizando C#, ASP.NET Core y SQL Server, centrándome en la escalabilidad, el rendimiento y la arquitectura limpia.</p>
+                    <p class="exp-detail">• Participé en la migración de un sistema monolítico a una arquitectura basada en microservicios, contribuyendo a la descomposición de servicios, el diseño de API y la gestión de dependencias mediante inyección de dependencias.</p>
+                    <p class="exp-detail">• Implementé Entity Framework Core, LINQ y consultas SQL optimizadas, garantizando la integridad de los datos, el rendimiento y la capacidad de mantenimiento.</p>
+                    <p class="exp-detail">• Colaboración frontend en ASP.NET, trabajando con HTML, CSS, JavaScript y Bootstrap para la construcción de interfaces web integradas con servicios backend. </p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos">
+        <h2>Proyectos</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+            <img src="img/GestionArt.png" alt="Proyecto 1">
+            <div class="project-content">
+                <h3>Gestor de Articulos</h3>
+                <p>App de escritorio para gestionar una tienda de Articulos Tecnologicos con integracion de ADO.NET para la conexion de BBDD. </p>
+
+                <div class="tags">
+                <span>C#</span>
+                <span>.NET</span>
+                <span>ADO.NET</span>
+                <span>SQL</span>
+                </div>
+
+                <div class="project-actions">
+                <a href="https://github.com/TizianoRivero/TpFinal-C--Nivel2/tree/main" target="_blank">Código</a>
+                </div>
+            </div>
+            </div>
+
+            <div class="project-card">
+            <img src="img/Pokedex.png" alt="Proyecto 1">
+            <div class="project-content">
+                <h3>Gestor de Articulos</h3>
+                <p>App de gestión diseñada para mostrar los fundamentos del backend, la integración de bases de datos y el diseño de aplicaciones en capas.</p>
+                <div class="tags">
+                <span>C#</span>
+                <span>.NET</span>
+                <span>ADO.NET</span>
+                <span>SQL</span>
+                </div>
+
+                <div class="project-actions">
+                <a href="https://github.com/TizianoRivero/Pokedex" target="_blank">Código</a>
+                </div>
+            </div>
+            </div>
+
+        </div>
+        </section>
+
+        <!-- Educación -->
+        <section  id = "educacion" data-aos="fade-up" data-aos-delay="240">
+            <h2>Educación</h2>
+            <ul class="edu-list">
+                <li>
+                    <strong>UTN Haedo</strong> | Tecnicatura en Programación <strong>[2024 - Actualidad]</strong>
+                    <p class="edu-detail">• Desarrollo de proyectos en C, C++, C#, .NET y SQL, incluyendo construcción de aplicaciones de escritorio y backend, diseño de bases de datos relacionales, implementación de lógica de negocio y manejo de consultas y procedimientos almacenados.</p>
+                </li>
+                <li>
+                    <strong>Comercial N°32</strong> | Técnico Contable <strong>[2017 - 2021]</strong>
+                    <p class="edu-detail">• Formación en gestión contable y planificación, incluyendo registración de operaciones, análisis de estados contables, control de gastos e ingresos y organización administrativa.</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Certificaciones -->
+
+        <section id="certificaciones">
+        <h2>Certificaciones</h2>
+            <div class="cert-wrapper">
+
+            <button class="cert-arrow left" id="certPrev">◀</button>
+
+            <div class="cert-track" id="certTrack">
+
+                <!-- tus tarjetas -->
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <h3>Bases de datos</h3>
+                        <p>Maxi Programa</p>
+                        <span>2025</span>
+                    </div>
+                    <a href="img/Curso-BBDD.png" target="_blank">
+                    <img src="img/Curso-BBDD.png">
+                    </a>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <h3>C# / .NET</h3>
+                        <p>Maxi Programa</p>
+                        <span>2025</span>
+                    </div>
+                    <a href="img/Curso-nivel 2.png" target="_blank">
+                    <img src="img/Curso-nivel 2.png">
+                    </a>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <h3>C# / .NET</h3>
+                        <p>Maxi Programa</p>
+                        <span>2024</span>
+                    </div>
+                    <a href="img/Curso-nivel 1.png" target="_blank">
+                    <img src="img/Curso-nivel 1.png">
+                    </a>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-info">
+                        <h3>Fundamentos de la programación</h3>
+                        <p>Maxi Programa</p>
+                        <span>2023</span>
+                    </div>
+                    <a href="img/Fundamentos.png" target="_blank">
+                    <img src="img/Fundamentos.png">
+                    </a>
+                </div>
+
+                <!-- seguís agregando más… -->
+
+            </div>
+
+            <button class="cert-arrow right" id="certNext">▶</button>
+
+        </div>
+        </section>
+
+        <!-- Contacto -->
+        <section data-aos="fade-up" data-aos-delay="400" id="contacto">
+            <h2>Contacto</h2>
+            <form id="contactForm">
+                <input type="text" name="nombre" placeholder="Tu nombre" required>
+                <input type="email" name="email" placeholder="Tu email" required>
+                <textarea name="mensaje" rows="5" placeholder="Tu mensaje..." required></textarea>
+                <button id="sendBtn" type="submit">Enviar</button>
+                <p id="formStatus"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+        <h2 class="logo">Tiziano Rivero</h2>
+        <p class="role">Desarrollador .NET</p>
+        <p class="tagline">Creando software para generar soluciones.</p>
+        </div>
+
+        <div class="footer-col">
+        <h3>Navegación</h3>
+        <ul>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#educacion">Educación</a></li>
+        </ul>
+        </div>
+
+        <div class="footer-col">
+        <h3>Contacto</h3>
+        <ul>
+            <li>riverotiziano32@gmail.com</li>
+            <li>+54 11 3848 0718</li>
+            <li><a href="https://github.com/TizianoRivero" target="_blank">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/tiziano-rivero" target="_blank">LinkedIn</a></li>
+        </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        2025 ® Tiziano Rivero - Portfolio Profesional.
+    </div>
+    </footer>
+
+</body>
+</html>
